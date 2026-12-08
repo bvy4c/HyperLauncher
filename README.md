@@ -1,2 +1,2 @@
 # HyperLauncher
-A HyperOS 4 style launcher [MADE WITH AI]
+A HyperOS 4 style launcher for android [MADE WITH AI]
